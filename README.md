@@ -1,31 +1,21 @@
-# Hi, I'm Jordan 👋
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.png">
+    <img src="assets/terminal-light.png" alt="Jordan Marcelino, software engineer in Indonesia">
+  </picture>
+</h1>
 
-Software Engineer with experience building reliable, scalable, and high-performance microservices. Passionate about continuous learning, embracing challenges, and driving professional growth.
+## About me
 
-## 💬 Languages
+I build backend systems, including microservices. In my side projects, I use Go to explore how
+services communicate and how to debug them when something goes wrong.
 
-![Programming Languages](https://skillicons.dev/icons?i=go,python,java,kotlin,javascript,typescript,html,css)
+I learn best by building something I can run, change, and come back to with better questions.
 
-## 🛢️ Databases
-
-![Databases](https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongo,redis,elasticsearch,kafka,rabbitmq)
-
-## 📸 Social Media
-
-[![CodeForces](https://img.shields.io/badge/Codeforces-445f9d?style=for-the-badge&logo=Codeforces&logoColor=white)](https://codeforces.com/profile/jordanbro)
-[![HackerRank](https://img.shields.io/badge/-Hackerrank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white)](https://www.hackerrank.com/profile/Jordannn)
-[![LeetCode](https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black)](https://leetcode.com/u/jordannn/)
-
-## 📊 GitHub Stats
-
-![Github Commit](https://github-readme-stats.vercel.app/api?username=jordanmarcelino&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)
-
-![Github Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jordanmarcelino&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
----
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jordanmarcelino/jordanmarcelino/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jordanmarcelino/jordanmarcelino/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/jordanmarcelino/jordanmarcelino/output/github-snake.svg" />
-</picture>
+<p>
+  <a href="https://www.linkedin.com/in/jordan-marcelino"><img src="assets/linkedin.svg" alt="" width="16" height="16"> LinkedIn</a>
+  &middot;
+  <a href="https://leetcode.com/u/jordannn/"><img src="assets/leetcode.svg" alt="" width="16" height="16"> LeetCode</a>
+  &middot;
+  <a href="https://jordan-marcelino.vercel.app"><img src="assets/website.svg" alt="" width="16" height="16"> Website</a>
+</p>
